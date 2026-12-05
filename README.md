@@ -106,4 +106,24 @@ MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
 ---
 
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Engines** in the AndMaverick body of work. The plumbing underneath production AI: workflows, events, ledgers, identity, queries, context.
+
+**Read:**
+
+- [The Job Nobody Has Yet](https://blog.andmaverick.com/the-job-nobody-has-yet)
+
+**Next to this:**
+
+- [mao-framework](https://github.com/AndMaverick/mao-framework). MAO governs a run. orchestra.dsl checks and prices the workflow before it runs.
+- [playbook.compiler](https://github.com/AndMaverick/playbook.compiler). orchestra.dsl checks a workflow in code. playbook.compiler checks the human playbook around it.
+- [workflow.fabric](https://github.com/AndMaverick/workflow.fabric). orchestra.dsl asks what a workflow will cost before it runs. workflow.fabric runs durable workflows and replays them.
+
+**The problem area behind it:** developer platforms. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
+
 **If this is your problem.** If you are deciding what to build, buy, and fund, I help leadership teams make that call with evidence. [Begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=repo&utm_campaign=orchestra.dsl).
